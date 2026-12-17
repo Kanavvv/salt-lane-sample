@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salt Lane Kitchen: supper cooked over fire</title>
+  <meta name="description" content="A small kitchen serving seasonal plates cooked over fire. See the menu, check tonight's hours and book a table.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__row">
+    <a class="wordmark" href="#top">Salt Lane Kitchen</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Hours</a>
+      <a class="btn btn--primary" href="#book">Book a table</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <h1>Supper, cooked over fire</h1>
+        <p class="lead">A small kitchen serving seasonal plates six nights a week.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#book">Book a table</a>
+          <a class="btn" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <div class="hero__photo" data-slot="hero" data-alt="A baker sliding a pizza on a long peel into a brick wood-fired oven">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Pizza_baker_woman_stone_oven_2.jpg/1280px-Pizza_baker_woman_stone_oven_2.jpg" width="4927" height="3285" sizes="(min-width: 60rem) 55vw, 100vw" alt="A baker sliding a pizza on a long peel into a brick wood-fired oven" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <div class="room" data-slot="room" data-alt="A white dining room with round linen tables and rattan chairs">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1920px-Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg" width="6585" height="4390" sizes="100vw" alt="A white dining room with round linen tables and rattan chairs" loading="lazy">
+  </div>
+
+  <section class="section" id="visit" aria-labelledby="visit-h">
+    <div class="container visit__grid">
+      <div class="visit__lead">
+        <h2 id="visit-h">Hours and address</h2>
+        <address class="addr">12 Salt Lane<br>Your City, 000000</address>
+        <p><span class="tag tag--out" id="open-tag">Checking the clock</span></p>
+      </div>
+      <ul class="hours" id="hours">
+        <li><span class="day">Monday</span><span class="num">Closed</span><span></span></li>
+        <li><span class="day">Tuesday</span><span class="num">12:00 to 15:00</span><span class="num">18:00 to 22:30</span></li>
+        <li><span class="day">Wednesday</span><span class="num">12:00 to 15:00</span><span class="num">18:00 to 22:30</span></li>
+        <li><span class="day">Thursday</span><span class="num">12:00 to 15:00</span><span class="num">18:00 to 22:30</span></li>
+        <li><span class="day">Friday</span><span class="num">12:00 to 15:00</span><span class="num">18:00 to 22:30</span></li>
+        <li><span class="day">Saturday</span><span class="num">12:00 to 15:00</span><span class="num">18:00 to 22:30</span></li>
+        <li><span class="day">Sunday</span><span class="num">12:00 to 15:00</span><span class="num">18:00 to 22:30</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section rule" id="menu" aria-labelledby="menu-h">
+    <div class="container">
+      <div class="menu__head">
+        <h2 id="menu-h">The menu</h2>
+        <div class="switch" role="tablist" aria-label="Menu">
+          <button role="tab" id="tab-lunch" aria-selected="false" aria-controls="panel-lunch" tabindex="-1">Lunch</button>
+          <button role="tab" id="tab-dinner" aria-selected="true" aria-controls="panel-dinner">Dinner</button>
+        </div>
+      </div>
+
+      <ul class="dishes" id="panel-lunch" role="tabpanel" aria-labelledby="tab-lunch" hidden>
+        <li><h3>Charred flatbread</h3><p>Whipped feta, thyme and olive oil.</p><span class="tag tag--in">Today</span></li>
+        <li><h3>Smoked aubergine</h3><p>Tahini, pomegranate and warm bread.</p><span class="tag tag--in">Today</span></li>
+        <li><h3>Lamb kofta</h3><p>Pickled onion, yoghurt and flatbread.</p><span class="tag tag--in">Today</span></li>
+        <li><h3>Burnt greens</h3><p>Lemon, chilli and toasted seeds.</p><span class="tag tag--out">Back tomorrow</span></li>
+      </ul>
+
+      <ul class="dishes" id="panel-dinner" role="tabpanel" aria-labelledby="tab-dinner">
+        <li><h3>Oak-grilled prawns</h3><p>Garlic butter, parsley and lemon.</p><span class="tag tag--in">Today</span></li>
+        <li><h3>Whole sea bream</h3><p>Preserved lemon, fennel and green sauce.</p><span class="tag tag--in">Today</span></li>
+        <li><h3>Slow short rib</h3><p>Charred leeks and a sticky red wine glaze.</p><span class="tag tag--in">Today</span></li>
+        <li><h3>Burnt honey tart</h3><p>Salted cream and black pepper.</p><span class="tag tag--out">Back tomorrow</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section book" id="book" aria-labelledby="book-h">
+    <div class="container book__grid">
+      <form class="form" id="booking" data-endpoint="" novalidate>
+        <h2 id="book-h">Book a table</h2>
+
+        <fieldset class="chips" id="party">
+          <legend class="legend">Party size</legend>
+          <label class="chip"><input type="radio" name="party" value="2" checked><span>2 people</span></label>
+          <label class="chip"><input type="radio" name="party" value="4"><span>4 people</span></label>
+          <label class="chip"><input type="radio" name="party" value="6"><span>6 people</span></label>
+        </fieldset>
+
+        <fieldset class="chips" id="times">
+          <legend class="legend">Time tonight</legend>
+          <label class="chip"><input type="radio" name="time" value="18:30"><span>18:30</span></label>
+          <label class="chip"><input type="radio" name="time" value="19:00" checked><span>19:00</span></label>
+          <label class="chip"><input type="radio" name="time" value="19:30"><span>19:30</span></label>
+          <label class="chip"><input type="radio" name="time" value="20:00"><span>20:00</span></label>
+          <label class="chip"><input type="radio" name="time" value="20:30"><span>20:30</span></label>
+        </fieldset>
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+        </div>
+
+        <div class="pick">
+          <p class="help" id="book-help" aria-live="polite">Pick a table on the plan.</p>
+          <button class="btn btn--primary" type="submit">Request this table</button>
+        </div>
+      </form>
+
+      <div class="plan" id="plan" role="group" aria-label="Table plan">
+        <p class="plan__note">Dashed tables are taken at this time. Tables too small for your party are dimmed.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot__grid">
+      <div>
+        <h2>Come hungry</h2>
+        <p class="lead" style="margin-top: var(--space-md)">12 Salt Lane, Your City, 000000. Open Tuesday to Sunday.</p>
+      </div>
+      <div class="foot__links">
+        <a href="#book">Book a table</a>
+        <a href="#menu">See the menu</a>
+        <a href="#visit">Hours and address</a>
+      </div>
+    </div>
+    <div class="foot__fine">
+      <p>A sample site by kuro. The name, address, hours and dishes are placeholders for the restaurant’s own.</p>
+      <p>Photographs: <a href="https://commons.wikimedia.org/wiki/File:Pizza_baker_woman_stone_oven_2.jpg">Øyvind Holmstad</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg">Basile Morin</a> (CC BY-SA 4.0), Wikimedia Commons.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="bar">
+  <div class="container bar__row">
+    <p><span class="tag tag--out" id="bar-tag">Checking the clock</span><span class="long" id="bar-text"></span></p>
+    <a class="btn btn--primary" href="#book">Book a table</a>
+  </div>
+</div>
+
+<script>
+/* slots: a photo that fails to load is removed, never left broken */
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });
+
+/* open or closed, from the clock and the sample hours */
+(function () {
+  var now = new Date(), d = now.getDay(), mins = now.getHours() * 60 + now.getMinutes();
+  var rows = document.querySelectorAll('#hours li');
+  var today = rows[(d + 6) % 7];
+  today.setAttribute('aria-current', 'date');
+  var windows = d === 1 ? [] : [[720, 900], [1080, 1350]];
+  var open = windows.some(function (w) { return mins >= w[0] && mins < w[1]; });
+  var next = windows.filter(function (w) { return w[0] > mins; })[0];
+  var tag = document.getElementById('open-tag'), bar = document.getElementById('bar-tag'), txt = document.getElementById('bar-text');
+  var label = open ? 'Open now' : 'Closed now';
+  [tag, bar].forEach(function (t) { t.textContent = label; t.className = 'tag ' + (open ? 'tag--in' : 'tag--out'); });
+  txt.textContent = open ? 'Tonight until 22:30' : (next ? 'Opens again today' : 'Opens Tuesday to Sunday');
+})();
+
+/* the menu switcher */
+(function () {
+  var tabs = document.querySelectorAll('[role="tab"]');
+  function show(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { var n = tabs[(i + 1) % tabs.length]; show(n); n.focus(); }
+    });
+  });
+  var h = new Date().getHours();
+  if (h < 16) show(tabs[0]);
+})();
+
+/* the table plan */
+(function () {
+  var seats = [2, 2, 4, 4, 4, 6], chosen = null;
+  var plan = document.getElementById('plan'), help = document.getElementById('book-help');
+  var form = document.getElementById('booking');
+  var btns = seats.map(function (n, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'table'; b.setAttribute('aria-pressed', 'false'); b.dataset.i = i;
+    b.innerHTML = 'Table ' + (i + 1) + '<small>Seats ' + n + '</small>';
+    b.addEventListener('click', function () { chosen = chosen === i ? null : i; render(); });
+    plan.insertBefore(b, plan.querySelector('.plan__note'));
+    return b;
+  });
+  function val(name) { return form.querySelector('input[name="' + name + '"]:checked').value; }
+  function taken(time, i) { var k = (parseInt(time.replace(':', ''), 10) / 30) | 0; return (i * 7 + k) % 5 === 0; }
+  function render() {
+    var party = +val('party'), time = val('time');
+    if (chosen !== null && (seats[chosen] < party || taken(time, chosen))) chosen = null;
+    btns.forEach(function (b, i) {
+      var small = seats[i] < party, busy = taken(time, i);
+      b.disabled = small || busy;
+      b.setAttribute('aria-pressed', chosen === i);
+      b.style.opacity = small && !busy ? '0.45' : '';
+    });
+    help.textContent = chosen === null ? 'Pick a table on the plan.' : 'Table ' + (chosen + 1) + ' for ' + party + ' at ' + time + '.';
+  }
+  form.addEventListener('change', render);
+  render();
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = ['name', 'phone'].filter(function (n) { var el = form.elements[n]; var ok = el.value.trim().length > 1; el.toggleAttribute('aria-invalid', !ok); return !ok; });
+    if (chosen === null) { help.textContent = 'Pick a table on the plan first.'; return; }
+    if (bad.length) { help.textContent = 'Add your name and a phone number so the kitchen can confirm.'; form.elements[bad[0]].focus(); return; }
+    if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet.'; return; }
+    fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+      .then(function (r) { help.textContent = r.ok ? 'Request sent. The kitchen will call to confirm.' : 'That did not send. Try again, or call the restaurant.'; })
+      .catch(function () { help.textContent = 'That did not send. Try again, or call the restaurant.'; });
+  });
+})();
+</script>
+</body>
+</html>
